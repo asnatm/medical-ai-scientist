@@ -6,6 +6,16 @@ Adapt a domain-agnostic AI Scientist framework to medical disease prediction usi
 
 ---
 
+## Agreed Decisions (post status meeting, April 2026)
+
+| Decision | Choice | Rationale |
+|---|---|---|
+| **Target task** | In-hospital mortality prediction | Well-benchmarked EHR task; clear SOTA to beat on MIMIC-IV |
+| **Primary dataset** | MIMIC-IV | PhysioNet credentialing in progress |
+| **Baseline framework** | AI Scientist v2 (SakanaAI) | Template-free; strongest publication record of the candidates |
+
+---
+
 ## Dataset Candidates
 
 All candidates are open and publicly available (free with registration/credentialing).

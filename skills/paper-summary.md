@@ -25,7 +25,8 @@ Which sub-community of researchers cares about this?
 How do they answer the question? What is the identification strategy?
 
 ## 4. Data
-What data do they use? Where precisely did they find it?
+What data do the
+y use? Where precisely did they find it?
 What is the unit of observation? Sample size? Time period?
 
 ## 5. Statistical Methods
@@ -50,6 +51,6 @@ A data appendix? URLs for the underlying data?
 2. Fill in every section — do not leave any section blank or write "N/A" without explanation.
 3. For **Findings**, include specific numbers (AUROCs, p-values, coefficients, effect sizes, etc.) directly from the paper.
 4. For **Replication Feasibility**, state clearly whether data/code are public and provide any URLs mentioned in the paper.
-5. Save the output to `papers/<original_filename>_summary.md`.
+5. Save the output to `papers/summary.md`.
 6. Update the session log in `Claude Logs/<today's date>.md` to record that the summary was completed.
 7. Update `CLAUDE.md` → Directory Structure if the summary file is a new file type.

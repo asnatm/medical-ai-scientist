@@ -1,0 +1,308 @@
+{
+    "topic": "titanic_survival",
+    "topic_file": "ai_scientist/ideas/titanic_survival.md",
+    "model": "gpt-4o",
+    "num_papers_retrieved": 22,
+    "search_queries": [
+        "Titanic survival prediction benchmark datasets and performance",
+        "State-of-the-art methods for tabular survival prediction with gradient boosting",
+        "Challenges of missing data and feature interactions in tabular datasets",
+        "Alternative machine learning techniques for small tabular datasets",
+        "Bayesian approaches and attention models in survival prediction tasks"
+    ],
+    "papers": [
+        {
+            "title": "Does combining numerous data types in multi-omics data improve or hinder performance in survival prediction? Insights from a large-scale benchmark study",
+            "authors": [
+                "Yingxia Li",
+                "Tobias Herold",
+                "Ulrich Mansmann"
+            ],
+            "venue": "BMC Medical Informatics and Decision Making",
+            "year": 2024,
+            "citationCount": 11,
+            "abstract": "Predictive modeling based on multi-omics data, which incorporates several types of omics data for the same patients, has shown potential to outperform single-omics predictive modeling. Most research in this domain focuses on incorporating numerous data types, despite the complexity and cost of acquiring them. The prevailing assumption is that increasing the number of data types necessarily improves predictive performance. However, the integration of less informative or redundant data types could"
+        },
+        {
+            "title": "Multimodal fusion strategies for survival prediction in breast cancer: A comparative deep learning study",
+            "authors": [
+                "Aurora Sucre",
+                "Xabier Calle S\u00e1nchez",
+                "Laura Valeria Perez-Herrera"
+            ],
+            "venue": "Computational and Structural Biotechnology Journal",
+            "year": 2025,
+            "citationCount": 10,
+            "abstract": "Accurate survival prediction in breast cancer remains a key challenge in oncology, requiring models that can integrate diverse clinical, molecular, and imaging data sources to guide breast cancer management. While recent deep learning models have explored multimodal integration for cancer survival prediction, their generalizability to unseen data remains limited. In this study, we developed and optimized unimodal and multimodal models for breast cancer survival prediction, systematically assessi"
+        },
+        {
+            "title": "Comparative Analysis of Gradient-Based Optimizers in Feedforward Neural Networks for Titanic Survival Prediction",
+            "authors": [
+                "I. Putu",
+                "Adi Pratama",
+                "Ni Wayan"
+            ],
+            "venue": "Indonesian Journal of Data and Science",
+            "year": 2025,
+            "citationCount": 1,
+            "abstract": "The Titanic survival prediction problem has served as a benchmark for testing machine learning algorithms, particularly for binary classification tasks involving tabular data. While numerous models have been applied to this dataset, Feedforward Neural Networks (FNNs), also referred to as Multilayer Perceptrons (MLPs), offer unique advantages due to their ability to approximate complex functions. This study investigates the performance of FNNs for survival prediction using the Titanic dataset, fo"
+        },
+        {
+            "title": "Machine Learning - Titanic Survival Prediction Analysis",
+            "authors": [
+                "Meixuan Li"
+            ],
+            "venue": "Highlights in Science Engineering and Technology",
+            "year": 2025,
+            "citationCount": 1,
+            "abstract": "The most well-known shipwreck in history, the Titanic, happened in April 1912. The dataset contains comprehensive details regarding everyone that stepped onto the ship, and more than 1,500 passengers and crew members perished in the catastrophe. This study investigates the effectiveness of logistic regression, multi-layer perceptron support vector machines, and XGBoost algorithms in forecasting passenger survivability using the Titanic passenger dataset. Numerous factors, including passengers' f"
+        },
+        {
+            "title": "Malignant pleural mesothelioma classification and survival prediction with CT imaging using ResNet.",
+            "authors": [
+                "Meng Zhou",
+                "Minghua Li",
+                "Qian Cao"
+            ],
+            "venue": "European Radiology",
+            "year": 2025,
+            "citationCount": 1,
+            "abstract": ""
+        },
+        {
+            "title": "Assessing the Impact of Fully Homomorphic Encryption on Machine Learning Performance: A Case Study in Titanic Survival Prediction",
+            "authors": [
+                "Ngo Hoang Nhat Khang",
+                "Ho Anh Tuan",
+                "Dam Minh Tung"
+            ],
+            "venue": "2025 10th International Conference on Applying New Technology in Green Buildings (ATiGB)",
+            "year": 2025,
+            "citationCount": 0,
+            "abstract": ""
+        },
+        {
+            "title": "Titanic Survival Prediction with Enhanced Random Forests",
+            "authors": [
+                "Sheng Xu"
+            ],
+            "venue": "Academic Journal of Science and Technology",
+            "year": 2026,
+            "citationCount": 0,
+            "abstract": "This paper proposes an enhanced random forest framework designed to address key challenges in the Titanic survival prediction task, including class imbalance, feature heterogeneity, and limited sample size. The method integrates an entropy-based adaptive feature weighting mechanism to amplify the influence of critical socio-demographic features\u2014such as gender and passenger class\u2014during decision tree splits, thereby improving split reliability and model interpretability. To mitigate bias arising "
+        },
+        {
+            "title": "Survival Prediction and Comparison of the Titanic based on Machine Learning Classifiers",
+            "authors": [
+                "Tony Wang"
+            ],
+            "venue": "Transactions on Computer Science and Intelligent Systems Research",
+            "year": 2024,
+            "citationCount": 0,
+            "abstract": "This study conducts a comparison of machine learning algorithms, including Logistic Regression (LR), Decision Tree Classifier (DT), and Random Forest Classifier (RF), to predict the survival outcomes of passengers on the Titanic. The dataset used in the study includes variables such as socio-economic status, age, gender, and family relationships; this paper meticulously prepares and analyzes the data to train and evaluate these models. The study's objective is to determine the impact of various "
+        },
+        {
+            "title": "Survival Analysis of the Titanic Using Random Forests",
+            "authors": [
+                "Tianchong Tang"
+            ],
+            "venue": "Proceedings of the 2nd International Conference on Data Analysis and Machine Learning",
+            "year": 2024,
+            "citationCount": 0,
+            "abstract": ": The Titanic disaster is one of the most widely studied maritime tragedies. Analyzing passenger survival rates has become a hot topic. This research endeavors to forecast the likelihood of survival among Titanic voyagers by employing a random forest algorithmic approach. The datasets employed in this analysis include features such as PassengerId, Survived, Pclass, Name, Sex, Age, SibSp, Parch, Ticket, Fare, Cabin, and Embarked. To enhance prediction performance, the author implemented a random "
+        },
+        {
+            "title": "SurvivalPFN: Amortizing Survival Prediction via In-Context Bayesian Inference",
+            "authors": [
+                "Shi-ang Qi",
+                "Vahid Balazadeh",
+                "Michael Cooper"
+            ],
+            "venue": "",
+            "year": 2026,
+            "citationCount": 0,
+            "abstract": "Survival analysis provides a powerful statistical framework for modeling time-to-event outcomes in the presence of censoring. However, selecting an appropriate estimator from the many specialized survival approaches often requires substantial methodological and domain expertise. We introduce SurvivalPFN, a prior-data fitted network that amortizes Bayesian inference for censored observations through in-context learning. SurvivalPFN is pretrained on a diverse family of synthetic, identifiable, and"
+        },
+        {
+            "title": "Data Fusion of Electronic Nose and Multispectral Imaging for Meat Spoilage Detection Using Machine Learning Techniques",
+            "authors": [
+                "V. Kodogiannis",
+                "Abeer Alshejari"
+            ],
+            "venue": "Italian National Conference on Sensors",
+            "year": 2025,
+            "citationCount": 11,
+            "abstract": "Meat quality plays a significant role in the consumers\u2019 health condition; hence, the constant pursuit for techniques capable of objective and accurate quality assessment by the meat industry. Multispectral imaging and electronic noses are valuable techniques for the rapid and non-destructive detection of meat spoilage. In order to take advantage of the complementary information provided by these two different sensing devices, a high-level data fusion strategy was explored. Through this fusion sc"
+        },
+        {
+            "title": "TabFlex: Scaling Tabular Learning to Millions with Linear Attention",
+            "authors": [
+                "Tuan Dinh",
+                "Tuan Dinh"
+            ],
+            "venue": "International Conference on Machine Learning",
+            "year": 2025,
+            "citationCount": 11,
+            "abstract": "Leveraging the in-context learning (ICL) capability of Large Language Models (LLMs) for tabular classification has gained significant attention for its training-free adaptability across diverse datasets. Recent advancements, like TabPFN, excel in small-scale tabular datasets but struggle to scale for large and complex datasets. Our work enhances the efficiency and scalability of TabPFN for larger datasets by incorporating linear attention mechanisms as a scalable alternative to complexity-quadra"
+        },
+        {
+            "title": "Predicting Spoilage Intensity Level in Sausage Products Using Explainable Machine Learning and GAN-Based Data Augmentation",
+            "authors": [
+                "V. Ince",
+                "Mohamed Bader-El-Den",
+                "Ramazan Esmeli"
+            ],
+            "venue": "Food and Bioprocess Technology",
+            "year": 2025,
+            "citationCount": 11,
+            "abstract": ""
+        },
+        {
+            "title": "Addressing the class imbalance in tabular datasets from a generative adversarial network approach in supervised machine learning",
+            "authors": [
+                "M. E. S\u00e1nchez-Guti\u00e9rrez",
+                "P. P. Gonz\u00e1lez-P\u00e9rez"
+            ],
+            "venue": "Journal of Algorithms &amp; Computational Technology",
+            "year": 2023,
+            "citationCount": 10,
+            "abstract": "One common issue with datasets used for supervised classification tasks is data imbalance or the unequal distribution of classes within a dataset. The class imbalance may cause biased machine learning models to favor the dominant class, misclassifying the minority class. Specific techniques can be employed to deal with the issue of class imbalance, including resampling by oversampling or undersampling and ensemble approaches. Besides, generative adversarial networks, a deep learning technique fo"
+        },
+        {
+            "title": "Computational Optimization of Ceramic Waste-Based Concrete Mixtures: A Comprehensive Analysis of Machine Learning Techniques",
+            "authors": [
+                "Amit Mandal",
+                "Sarvesh P. S. Rajput"
+            ],
+            "venue": "Archives of Computational Methods in Engineering",
+            "year": 2025,
+            "citationCount": 9,
+            "abstract": ""
+        },
+        {
+            "title": "A survey on Machine Learning Methods used for Classification of Cardiovascular disease using ECG and Image Processing Techniques",
+            "authors": [
+                "M. Upamanyu",
+                "Karun Chakki",
+                "Varun P Kulkarni"
+            ],
+            "venue": "2024 International Conference on Electronics, Computing, Communication and Control Technology (ICECCC)",
+            "year": 2024,
+            "citationCount": 3,
+            "abstract": "This research explores critical research gaps in cardiovascular disease detection and prediction, emphasizing the urgent need for further investigation. The identified gaps encompass interpretability issues in machine learning models, insufficient comparisons between contemporary and traditional diagnostic methods, and a lack of attention to generalization performance across diverse patient populations. The review underscores the importance of addressing gaps in model interpretability, real-worl"
+        },
+        {
+            "title": "Machine Learning Predictions of Single Clad Geometry in Directed Energy Deposition",
+            "authors": [
+                "Michael Juhasz"
+            ],
+            "venue": "",
+            "year": 2020,
+            "citationCount": 1,
+            "abstract": "Within the Additive Manufacturing area of Directed Energy Deposition (DED), single clad geometry prediction has been well covered within the literature. Currently, the two accepted methodologies of geometry prediction are physics numerical simulation, and semi-empirical regression. This work seeks to add a viable alternative through machine learning techniques. Machine learning has enjoyed many successes in the past few years due to the availability of large datasets for which these techniques s"
+        },
+        {
+            "title": "Large Language Models as Universal Predictors? An Empirical Study on Small Tabular Datasets",
+            "authors": [
+                "Nikolaos Pavlidis",
+                "Vasilis Perifanis",
+                "Symeon Symeonidis"
+            ],
+            "venue": "arXiv.org",
+            "year": 2025,
+            "citationCount": 0,
+            "abstract": "Large Language Models (LLMs), originally developed for natural language processing (NLP), have demonstrated the potential to generalize across modalities and domains. With their in-context learning (ICL) capabilities, LLMs can perform predictive tasks over structured inputs without explicit fine-tuning on downstream tasks. In this work, we investigate the empirical function approximation capability of LLMs on small-scale structured datasets for classification, regression and clustering tasks. We"
+        },
+        {
+            "title": "Can Augmentation Help Small Survey Datasets: Machine Learning Models for Predicting Academic Impact of Social Media Addiction and Procrastination",
+            "authors": [
+                "Tausia Tahsin Nuzum",
+                "Sumita Tasnim",
+                "T. Simran"
+            ],
+            "venue": "Student Conference on Research and Development",
+            "year": 2025,
+            "citationCount": 0,
+            "abstract": "Social media use is prevalent among students and is associated with procrastination that can negatively affect academic performance. Detecting at-risk students from small, imbalanced surveys is challenging. This study examines whether synthetic data can improve prediction. Risk prediction was performed using seven classifiers: logistic regression (LR), random forest (RF), gradient boosting (GB), support vector machine (SVM) with RBF kernel, k-nearest neighbors (KNN), Gaussian Naive Bayes (GNB), "
+        },
+        {
+            "title": "Research of Generative Machine Learning Methods to Improve Predictive Models Efficiency on Small Data",
+            "authors": [
+                "Ivan Khokhlov",
+                "Irina Bolodurina",
+                "Svetlana Kolesnik"
+            ],
+            "venue": "2025 International Russian Automation Conference (RusAutoCon)",
+            "year": 2025,
+            "citationCount": 0,
+            "abstract": "In artificial intelligence research, a persistent challenge arises when training machine learning models on datasets with limited dimensionality and small sample sizes, which can significantly hinder model performance and generalization. This issue is particularly evident in specialized domains such as biomedical studies, where data collection is constrained by experimental complexity and ethical considerations. One such example is the study of elemental homeostasis in rats exposed to varying di"
+        },
+        {
+            "title": "Uncertainty Estimation in Cancer Survival Prediction",
+            "authors": [
+                "H. Loya",
+                "P. Poduval",
+                "Deepak Anand"
+            ],
+            "venue": "arXiv.org",
+            "year": 2020,
+            "citationCount": 4,
+            "abstract": "Survival models are used in various fields, such as the development of cancer treatment protocols. Although many statistical and machine learning models have been proposed to achieve accurate survival predictions, little attention has been paid to obtain well-calibrated uncertainty estimates associated with each prediction. The currently popular models are opaque and untrustworthy in that they often express high confidence even on those test cases that are not similar to the training samples, an"
+        },
+        {
+            "title": "Artificial intelligence and soft computing - ICAISC 2004 : 7th International Conference, Zakopane, Poland, June 7-11, 2004 : proceedings",
+            "authors": [
+                "L. Rutkowski"
+            ],
+            "venue": "",
+            "year": 2004,
+            "citationCount": 0,
+            "abstract": ""
+        }
+    ],
+    "knowledge_base": {
+        "existing_methods": [
+            {
+                "name": "Gradient Boosted Tree Ensembles",
+                "description": "Uses XGBoost, LightGBM, and CatBoost with hyperparameter tuning for survival prediction.",
+                "best_result": "~83% accuracy",
+                "limitation": "Relies heavily on manual feature engineering and does not fully utilize feature interaction or address missing data uncertainty."
+            },
+            {
+                "name": "Feedforward Neural Networks",
+                "description": "FNNs applied to the Titanic dataset for binary classification tasks involving tabular data.",
+                "best_result": "Not specified",
+                "limitation": "Requires extensive tuning and may not handle small datasets well."
+            },
+            {
+                "name": "Enhanced Random Forests",
+                "description": "An enhanced random forest framework with an entropy-based adaptive feature weighting mechanism.",
+                "best_result": "Not specified",
+                "limitation": "Focused on addressing class imbalance rather than exploiting interaction structures."
+            }
+        ],
+        "key_benchmarks": [
+            {
+                "dataset": "Kaggle Titanic",
+                "best_accuracy": "83-84%",
+                "method": "XGBoost + LightGBM stacked ensemble with manual feature engineering",
+                "year": "2023"
+            }
+        ],
+        "identified_gaps": [
+            "Lack of systematic exploitation of interaction structures between features.",
+            "Uncertainty in missing value imputation not effectively addressed."
+        ],
+        "problem_constraints": {
+            "sample_size": "891 training samples",
+            "feature_types": "Categorical, ordinal, and continuous features",
+            "missing_data": "Contains missing values",
+            "class_imbalance": "Present",
+            "interaction_structure": "Strong non-linear interactions"
+        },
+        "unexplored_directions": [
+            "Automated feature interaction modeling.",
+            "Attention-based tabular models for survival prediction."
+        ]
+    }
+}
